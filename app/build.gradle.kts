@@ -11,7 +11,7 @@ val signingFile = rootProject.file("keystore.properties")
 val signingProperties = Properties().apply { if (signingFile.exists()) signingFile.inputStream().use(::load) }
 
 // release-please raises this line; versionCode follows it so the two never drift apart.
-val appVersion = "0.0.0" // x-release-please-version
+val appVersion = "0.1.0" // x-release-please-version
 val (versionMajor, versionMinor, versionPatch) = appVersion.split(".").map(String::toInt)
 
 android {
